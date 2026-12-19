@@ -16,8 +16,8 @@
   <header>
     <p>Gallery</p>
     <h1>Privacy policy</h1>
-    <p class="version">Applies to Gallery 1.5.4 · Policy revision 3</p>
-    <p>Gallery displays a photo home page, optionally downloads a Google Photos shared album, and provides a Google search box. Gallery has no analytics, advertising, tracking scripts, or developer-operated data collection server. The developer does not receive or sell your album link, photos, or searches through the extension.</p>
+    <p class="version">Applies to Gallery 1.5.5 · Policy revision 4</p>
+    <p>Gallery displays a photo home page with a clock and date and optionally downloads a Google Photos shared album. Gallery has no analytics, advertising, tracking scripts, or developer-operated data collection server. The developer does not receive or sell your album link or photos through the extension.</p>
   </header>
   <main>
     <h2>Stock photos</h2>
@@ -32,9 +32,6 @@
     <p>Downloaded photo files are cached in IndexedDB on this device for offline display. Photo identifiers, source URLs, dimensions, album state, progress, and error messages are stored in the browser's local extension storage. Gallery does not upload your photos. Google receives the requests needed to retrieve the album and photos; the browser's sync provider receives the saved link when account sync is active.</p>
     <p>A resource-limit failure pauses automatic requests for the selected album and removes its scheduled alarm. The pause is stored locally and survives browser restarts. Choose Sync now to retry manually or configure another album. A further limit failure pauses again; a successful retry restores scheduled checks. Ordinary network failures remain eligible for scheduled retries. Downloads use up to four parallel workers and reuse verified cached photos.</p>
 
-    <h2>Google search</h2>
-    <p>Typing in Gallery's search box does not send a request. Submitting a search opens Google Search with your query. Google receives the search terms, your IP address, and normal browser navigation information, which may include Google cookies and your signed-in account. Gallery does not save searches in extension storage or send them to the developer. Your browser and Google may retain search or navigation history according to their settings.</p>
-
     <h2>Retention and deletion</h2>
     <p>Gallery supports up to 2,000 photos per album, excluding videos, and a shared 2 GiB cache of downloaded photo bytes per browser profile. It requests resized copies within 1600 × 1600 pixels. Each downloaded image is capped at 20 MiB, 16 megapixels, and 8,192 pixels per side; album-page responses are capped at 16 MiB. These limits apply to Gallery's copies, not your originals in Google Photos. A limit failure stops the sync, discards new files from that attempt, and retains the last saved version of the selected album. A new album uses stock photos until its first successful sync. An existing cache is measured on upgrade without erasing the user's saved photos; new writes and completed albums must fit the budget.</p>
     <p>Saved photos remain available offline until a successful sync removes them, you clear the album setting, or the extension's stored data is removed. Interrupted downloads may leave partial cached photos for a later retry. Changing albums immediately changes the displayed selection; older cached files can remain until a successful sync or until you clear the link.</p>
@@ -43,7 +40,7 @@
 
     <h2>Permissions and consent</h2>
     <p>Gallery requests storage for settings and cached photos, alarms for scheduled album checks, and unlimitedStorage for local photo caching. Host access is restricted to Google's Photos link, album, and image hosts. Gallery does not request access to all websites, browsing history, passwords, or cookies.</p>
-    <p>Firefox's data disclosure covers website content (album photos and metadata), URL information (the album link), and search terms submitted to Google. The new-tab page works with stock photos without an album link. Album access begins only after a link is configured; Google Search is contacted only when you submit a search.</p>
+    <p>Firefox's data disclosure covers website content (album photos and metadata) and URL information (the album link). The new-tab page works with stock photos without an album link. Album access begins only after a link is configured.</p>
 
     <h2>Third-party services</h2>
     <p>Google and your browser's sync provider handle information under their own policies: <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a> and <a href="https://www.mozilla.org/privacy/firefox/" rel="noreferrer">Firefox Privacy Notice</a>. Gallery does not use the Google Photos API or OAuth; it reads the shared page you provide.</p>
